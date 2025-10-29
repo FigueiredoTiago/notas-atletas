@@ -40,7 +40,7 @@ const resumoNotasDosAtletas = (atletas) => {
 
     let ord = atleta.notas.sort((a, b) => a - b);
 
-    // Elimina a maior e a menor nota
+    
     let notas = atleta.notas.slice(1, 4);
 
     let qtdNotas = notas.length;
@@ -49,7 +49,7 @@ const resumoNotasDosAtletas = (atletas) => {
       return atual + prox;
     });
 
-    let media = somaNotas / qtdNotas; //deve ser calculado com base na nota do meio, exclui a alta e mais baixa nota
+    let media = somaNotas / qtdNotas; 
 
     return `Atleta: \n ${atleta.nome} \n Notas Obtidas: ${atleta.notas.join(
       ","
